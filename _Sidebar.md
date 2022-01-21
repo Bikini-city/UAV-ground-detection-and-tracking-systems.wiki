@@ -18,7 +18,7 @@
     <ul>
         <li><a href='https://github.com/Bikini-city/UAV-ground-detection-and-tracking-systems/wiki/Week2_Day1-%ED%9A%8C%EC%9D%98%EB%A1%9D'>day1(220118)</a></li>
         <li><a href='https://github.com/Bikini-city/UAV-ground-detection-and-tracking-systems/wiki/Week2_Day2-%ED%9A%8C%EC%9D%98%EB%A1%9D'>day2(220119)</a></li>
-        <li><a href='https://github.com/Bikini-city/UAV-ground-detection-and-tracking-systems/wiki/Week2_Day4-%ED%9A%8C%EC%9D%98%EB%A1%9D'>day2(220119)</a></li>
+        <li><a href='https://github.com/Bikini-city/UAV-ground-detection-and-tracking-systems/wiki/Week2_Day4-%ED%9A%8C%EC%9D%98%EB%A1%9D'>day4(220121)</a></li>
     </ul>
 </details>
 
