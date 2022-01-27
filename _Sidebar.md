@@ -22,6 +22,13 @@
     </ul>
 </details>
 
+<details>
+    <summary>Week 3</summary>
+    <ul>
+        <li><a href='https://github.com/Bikini-city/UAV-ground-detection-and-tracking-systems/wiki/Week3_Day3-%ED%9A%8C%EC%9D%98%EB%A1%9D'>day3(220127)</a></li>
+    </ul>
+</details>
+
 ## 회고
 
 [Week 1](https://github.com/Bikini-city/UAV-ground-detection-and-tracking-systems/wiki/Week1-%ED%9A%8C%EA%B3%A0)
